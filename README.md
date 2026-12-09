@@ -1,17 +1,18 @@
 # Personal-Projects-Electronic-Safebox
 Features the safebox's full code description, KiCad schematic, and PCB layout. 
 
-//<img width="300" alt="Finished Mobile Robot Turtle" src="https://github.com/user-attachments/assets/b5dc2c1b-1ded-4c74-b9b6-ad6027468058" />
+-- Image ********
 
 ## Overview
 This summer project aims to design and build an electronic safe box to store, conceal, and organise valuable assets. 
 
 ## Features
-- Drives and turns in response to Logo commands sent over the serial interface
-- Ultrasonic sensor detects obstructions greater than 0 cm and up to 30 cm away
-- Active buzzer sounds whenever an obstruction is detected
-- Custom PCB shield designed in KiCad to drive the two DC motors and connect the buzzer and ultrasonic sensor
-- Enclosure features a battery holder to hold the battery pack, slots to insert the two motors, and snap-hooks to secure     the Arduino
+- Two analogue pins are configured as digital outputs to control a bidirectional switch. It emits a green light whenever a correct PIN is entered from the keypad or when the keycard is scanned on the contactless scanner. If the PIN is incorrect, the LED emits red light.  
+- Features op-amp circuitry configured as a comparator to activate the buzzer module whenever an incorrect PIN is entered. The buzzer module interfaces with the bidirectional LED.
+- Features a 5-second timer to allow the system and servo to cool down after activation. A 74LS47N initialises the value 5 in binary and drives the 7-segment display's segments. The program initialises and decrements the count by one second. 
+- A 16 x 2 LCD displays the pin and indicates to the user whether the activation was successful or in successful.
+- A 4×4 matrix keypad is used to map and read the keys 1, 2, A, B, E (Enter), and R (Reset) as inputs.
+- 
 
 ## Hardware
 - Board: Arduino Uno
