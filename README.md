@@ -1,7 +1,9 @@
 # Personal-Projects-Electronic-Safebox
 Features the safebox's full code description, KiCad schematic, and PCB layout. 
 
+
 <img width="426" height="278" alt="image" src="https://github.com/user-attachments/assets/87cf71ed-5890-44d2-9623-75f3ae369a8b" />
+
 
 
 ## Overview
